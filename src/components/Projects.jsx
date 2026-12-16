@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Github, ExternalLink, ChevronDown, Zap } from 'lucide-react';
+import { Github, ExternalLink, Zap } from 'lucide-react';
 import './Projects.css';
 
 const projects = [
@@ -72,14 +72,146 @@ const projects = [
     category: 'Full Stack',
     image: '/dashboard.png',
   },
+  {
+    id: 6,
+    title: 'FinFlow',
+    subtitle: 'Finance Dashboard',
+    description: 'Built a responsive financial dashboard with analytics, transaction tracking, and role-based UI. Implemented interactive visualizations and efficient state management for a seamless user experience.',
+    impact: 'Role-based access control with interactive Recharts visualizations',
+    tech: ['React', 'TypeScript', 'Recharts', 'TailwindCSS'],
+    github: 'https://github.com/yashaswini-mn-26/Finance-FinFlow.git',
+    demo: 'https://finance-fin-flow.vercel.app/',
+    featured: true,
+    category: 'Frontend',
+    image: '/finflow.png',
+  },
+  {
+    id: 7,
+    title: 'Whisper',
+    subtitle: 'Anonymous Social Platform',
+    description: 'Developed a real-time anonymous social platform for secure content sharing and user interaction, with Firebase Authentication and Firestore updates.',
+    impact: 'Real-time Firestore updates with an anonymous identity system',
+    tech: ['React.js', 'Firebase Auth', 'Firestore', 'Real-time DB'],
+    github: 'https://github.com/yashaswini-mn-26/Confession-App.git',
+    demo: 'https://confession-app-livid.vercel.app/',
+    featured: false,
+    category: 'Full Stack',
+    image: '/whisper.png',
+  },
+  {
+    id: 8,
+    title: 'Plant Disease Prediction',
+    subtitle: 'Deep Learning CNN System',
+    description: 'Trained CNN-based models on 17,000+ leaf images for multi-class disease classification and deployed a real-time inference pipeline.',
+    impact: '97.3% classification accuracy across 17,000+ training images',
+    tech: ['Python', 'TensorFlow', 'PyTorch', 'CNN', 'OpenCV'],
+    github: 'https://github.com/yashaswini-mn-26/Plant-Disease-Prediction.git',
+    demo: '#',
+    featured: false,
+    category: 'ML / AI',
+    image: '/plant.png',
+  },
+  {
+    id: 9,
+    title: 'Thought Process Corporate Website',
+    subtitle: 'Corporate Website',
+    description: 'Built a responsive corporate website with a modern interface and analytics integration.',
+    impact: 'Live production corporate site',
+    tech: ['HTML', 'Tailwind CSS', 'Bootstrap', 'JavaScript'],
+    github: '#',
+    demo: 'https://www.thoughtprocess.co.in/',
+    featured: false,
+    category: 'Frontend',
+    image: '/tps.png',
+  },
+  {
+    id: 10,
+    title: 'Swapnodaya Website',
+    subtitle: 'NGO Production Platform',
+    description: 'Developed a responsive production website for an NGO, focusing on performance, accessibility, and SEO.',
+    impact: 'Live production website',
+    tech: ['HTML', 'Tailwind CSS', 'JavaScript'],
+    github: '#',
+    demo: 'https://swapnodaya.com/',
+    featured: false,
+    category: 'Frontend',
+    image: '/swap.png',
+  },
+  {
+    id: 11,
+    title: 'Exskilence Platform',
+    subtitle: 'Corporate Upskilling Website',
+    description: 'Built a responsive corporate platform for upskilling programs with analytics integration.',
+    impact: 'Live production corporate site',
+    tech: ['HTML', 'Tailwind CSS', 'Bootstrap', 'JavaScript'],
+    github: '#',
+    demo: 'https://www.exskilence.com/',
+    featured: false,
+    category: 'Frontend',
+    image: '/exs.png',
+  },
+  {
+    id: 12,
+    title: 'Gesture Volume Control',
+    subtitle: 'Computer Vision Input System',
+    description: 'Built a real-time hand-gesture recognition system that maps MediaPipe landmarks to system audio controls.',
+    impact: 'Real-time gesture recognition using MediaPipe hand landmarks',
+    tech: ['Python', 'OpenCV', 'MediaPipe', 'Computer Vision'],
+    github: 'https://github.com/yashaswini-mn/gesture-volume-control',
+    demo: '#',
+    featured: false,
+    category: 'ML / AI',
+    image: '/gesture.jpg',
+  },
+  {
+    id: 13,
+    title: 'Bookstore App',
+    subtitle: 'Full CRUD MERN Application',
+    description: 'Built a full CRUD bookstore inventory application using the MERN stack.',
+    impact: 'Inventory management backed by REST APIs and MongoDB',
+    tech: ['MongoDB', 'Express', 'React', 'Node.js'],
+    github: 'https://github.com/yashaswini-mn/BookStore',
+    demo: '#',
+    featured: false,
+    category: 'Full Stack',
+    image: '/book.png',
+  },
+  {
+    id: 14,
+    title: 'Event Management System',
+    subtitle: 'Java EE Web Application',
+    description: 'Built an event creation and registration system with a Java EE backend and MySQL database.',
+    impact: 'Database integration using JDBC and Java Servlets',
+    tech: ['Java', 'JSP', 'MySQL', 'Servlets', 'JDBC'],
+    github: 'https://github.com/yashaswini-mn/EventManagement',
+    demo: '#',
+    featured: false,
+    category: 'Full Stack',
+    image: '/event.png',
+  },
+  {
+    id: 15,
+    title: 'EStudy LMS Prototype',
+    subtitle: 'UI/UX Figma Design System',
+    description: 'Designed an LMS prototype with analytics, video tracking, user flows, and a complete design system.',
+    impact: 'End-to-end learning platform prototype',
+    tech: ['Figma', 'UI/UX', 'Design System', 'Prototyping'],
+    github: 'https://www.figma.com/proto/wfE3NyjnAilnqfetkk17gl/E-study',
+    demo: '#',
+    featured: false,
+    category: 'Design',
+    image: '/dashboard.png',
+  },
 ];
 
-const categories = ['All', 'Full Stack', 'Backend', 'AI / ML'];
+const categories = ['All', 'Full Stack', 'ML / AI', 'Frontend', 'Backend', 'Design'];
 
 const categoryColor = {
   'Full Stack': 'blue',
+  'ML / AI': 'purple',
+  'Frontend': 'teal',
   'Backend': 'orange',
-  'AI / ML': 'purple',
+  'Design': 'pink',
 };
 
 const ProjectCard = ({ project, index }) => (
@@ -148,13 +280,10 @@ const ProjectCard = ({ project, index }) => (
 
 const Projects = () => {
   const [activeCategory, setActiveCategory] = useState('All');
-  const [showAll, setShowAll] = useState(false);
 
   const filtered = activeCategory === 'All'
     ? projects
-    : projects.filter(p => p.category === activeCategory || p.category.includes(activeCategory.replace(' / AI', '')));
-
-  const displayed = showAll ? filtered : filtered.slice(0, 6);
+    : projects.filter(p => p.category === activeCategory);
 
   return (
     <section className="projects-section section-container" id="projects">
@@ -170,7 +299,7 @@ const Projects = () => {
           {categories.map(cat => (
             <button
               key={cat}
-              onClick={() => { setActiveCategory(cat); setShowAll(false); }}
+              onClick={() => setActiveCategory(cat)}
               className={`projects-filter__btn ${activeCategory === cat ? 'projects-filter__btn--active' : ''}`}
             >
               {cat}
@@ -181,22 +310,11 @@ const Projects = () => {
 
       <motion.div layout className="projects-grid">
         <AnimatePresence mode="popLayout">
-          {displayed.map((project, i) => (
+          {filtered.map((project, i) => (
             <ProjectCard key={project.id} project={project} index={i} />
           ))}
         </AnimatePresence>
       </motion.div>
-
-      {filtered.length > 6 && (
-        <motion.div layout className="projects-footer">
-          <button className="btn-secondary projects-more-btn" onClick={() => setShowAll(!showAll)}>
-            {showAll ? 'Show Less' : `View All ${filtered.length} Projects`}
-            <motion.span animate={{ rotate: showAll ? 180 : 0 }} transition={{ duration: 0.3 }}>
-              <ChevronDown size={16} />
-            </motion.span>
-          </button>
-        </motion.div>
-      )}
     </section>
   );
 };
