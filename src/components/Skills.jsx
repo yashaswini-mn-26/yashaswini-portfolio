@@ -1,8 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Code2, Globe, Server, Database, GitMerge, BrainCircuit, Monitor } from 'lucide-react';
-import { FaReact, FaNodeJs, FaPython, FaJava, FaDocker, FaGithub } from 'react-icons/fa';
-import { SiTypescript, SiJavascript, SiDjango, SiTensorflow, SiPostgresql, SiMongodb, SiNextdotjs, SiTailwindcss, SiFlask, SiFastapi } from 'react-icons/si';
+import { Code2, Globe, Server, Database, GitMerge, Activity, Monitor } from 'lucide-react';
+import { FaReact, FaNodeJs, FaPython, FaJava, FaDocker } from 'react-icons/fa';
+import { SiTypescript, SiJavascript, SiDjango, SiPostgresql, SiMongodb, SiFlask } from 'react-icons/si';
 import './Skills.css';
 
 const skillGroups = [
@@ -10,63 +10,58 @@ const skillGroups = [
     label: 'Languages',
     icon: <Code2 size={18} />,
     color: 'blue',
-    skills: ['Python', 'JavaScript (ES6+)', 'TypeScript', 'Java', 'SQL', 'C'],
+    skills: ['Python', 'JavaScript (ES6+)', 'TypeScript', 'Java', 'SQL'],
   },
   {
     label: 'Frontend',
     icon: <Globe size={18} />,
     color: 'teal',
-    skills: ['React.js', 'Next.js', 'Tailwind CSS', 'HTML5 / CSS3', 'Framer Motion', 'Bootstrap'],
+    skills: ['React', 'TypeScript', 'HTML5', 'CSS3', 'Reusable components', 'Responsive UI'],
   },
   {
     label: 'Backend',
     icon: <Server size={18} />,
     color: 'purple',
-    skills: ['Node.js', 'Express.js', 'Django REST', 'FastAPI', 'Flask', 'Java EE'],
+    skills: ['Django', 'Django REST Framework', 'Flask', 'Node.js', 'Express', 'REST API design', 'JWT', 'API encryption'],
   },
   {
     label: 'Databases',
     icon: <Database size={18} />,
     color: 'orange',
-    skills: ['PostgreSQL', 'MongoDB', 'SQL Server', 'MySQL', 'Firebase', 'JDBC'],
+    skills: ['SQL Server', 'PostgreSQL', 'MongoDB', 'Redis', 'Query optimization'],
   },
   {
     label: 'DevOps & Cloud',
     icon: <GitMerge size={18} />,
     color: 'green',
-    skills: ['Docker', 'Jenkins', 'CI/CD', 'Microsoft Azure', 'Git / GitHub', 'GitLab'],
+    skills: ['Azure Linux VMs', 'Load Balancer', 'VM Scale Sets', 'NSG', 'Docker', 'Jenkins CI/CD', 'Nginx', 'Kubernetes / K3s', 'Linux', 'Cloudinary'],
   },
   {
-    label: 'AI & ML',
-    icon: <BrainCircuit size={18} />,
+    label: 'Monitoring',
+    icon: <Activity size={18} />,
     color: 'pink',
-    skills: ['TensorFlow', 'PyTorch', 'OpenCV', 'Scikit-Learn', 'NumPy', 'Pandas', 'Mediapipe'],
+    skills: ['Prometheus', 'Grafana', 'Loki', 'Sentry', 'PagerDuty', 'k6'],
   },
   {
     label: 'CS Fundamentals',
     icon: <Monitor size={18} />,
     color: 'gray',
-    skills: ['DSA', 'OOP', 'System Design', 'REST APIs', 'Microservices', 'MVC'],
+    skills: ['pytest', 'Postman', 'Jest', 'Data structures & algorithms', 'OOP', 'System design fundamentals'],
   },
 ];
 
 const marqueeItems = [
   { icon: <FaReact />, name: 'React', color: '#61DAFB' },
-  { icon: <SiNextdotjs />, name: 'Next.js', color: 'currentColor' },
   { icon: <SiJavascript />, name: 'JavaScript', color: '#F7DF1E' },
   { icon: <SiTypescript />, name: 'TypeScript', color: '#3178C6' },
   { icon: <FaPython />, name: 'Python', color: '#3776AB' },
   { icon: <SiDjango />, name: 'Django', color: '#197250' },
   { icon: <SiFlask />, name: 'Flask', color: 'currentColor' },
-  { icon: <SiFastapi />, name: 'FastAPI', color: '#009688' },
   { icon: <FaNodeJs />, name: 'Node.js', color: '#339933' },
   { icon: <FaJava />, name: 'Java', color: '#007396' },
-  { icon: <SiTensorflow />, name: 'TensorFlow', color: '#FF6F00' },
-  { icon: <FaDocker />, name: 'Docker', color: '#2496ED' },
   { icon: <SiPostgresql />, name: 'PostgreSQL', color: '#336791' },
   { icon: <SiMongodb />, name: 'MongoDB', color: '#47A248' },
-  { icon: <FaGithub />, name: 'GitHub', color: 'currentColor' },
-  { icon: <SiTailwindcss />, name: 'Tailwind', color: '#06B6D4' },
+  { icon: <FaDocker />, name: 'Docker', color: '#2496ED' },
 ];
 
 const colorMap = {
@@ -95,7 +90,7 @@ const Skills = () => (
     <div className="section-label">Expertise</div>
     <h2 className="section-heading">Technical Skills</h2>
     <p className="section-subheading">
-      A full-stack engineer comfortable across the entire development lifecycle — from pixel-perfect frontends to optimized backend APIs and ML pipelines.
+      A practical full-stack toolkit spanning backend engineering, responsive React interfaces, databases, cloud deployment, monitoring, and testing.
     </p>
 
     {/* Marquee */}

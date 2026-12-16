@@ -5,10 +5,10 @@ import './Education.css';
 
 const education = [
   {
-    degree: 'B.E. – Computer Science & Engineering',
+    degree: 'Bachelor of Engineering in Computer Science',
     institution: 'Mysuru Royal Institute of Technology',
     location: 'Mandya, Karnataka',
-    period: '2021 – 2025',
+    period: 'Aug 2021 – May 2025',
     score: '9.2 / 10',
     scoreLabel: 'CGPA',
     highlight: true,

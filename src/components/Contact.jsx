@@ -1,16 +1,13 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Mail, Github, Linkedin, Phone, Download, Heart, Send, MapPin } from 'lucide-react';
-import { SiKaggle, SiLeetcode } from 'react-icons/si';
 import './Contact.css';
 
 const socialLinks = [
-  { icon: <Mail size={18} />, label: 'Email', value: 'yashaswinimn26@gmail.com', href: 'mailto:yashaswinimn26@gmail.com' },
+  { icon: <Mail size={18} />, label: 'Email', value: 'yashaswinimn75@gmail.com', href: 'mailto:yashaswinimn75@gmail.com' },
   { icon: <Phone size={18} />, label: 'Phone', value: '+91 9353191699', href: 'tel:+919353191699' },
   { icon: <Linkedin size={18} />, label: 'LinkedIn', value: 'yashaswini-m-n', href: 'https://www.linkedin.com/in/yashaswini-m-n/' },
-  { icon: <Github size={18} />, label: 'GitHub', value: 'yashaswini-mn', href: 'https://github.com/yashaswini-mn/' },
-  { icon: <SiLeetcode size={18} />, label: 'LeetCode', value: 'Yashaswini-m-n', href: 'https://leetcode.com/u/Yashaswini-m-n/' },
-  { icon: <SiKaggle size={18} />, label: 'Kaggle', value: 'yashaswinimn', href: 'https://www.kaggle.com/yashaswinimn' },
+  { icon: <Github size={18} />, label: 'GitHub', value: 'yashaswini-mn-26', href: 'https://github.com/yashaswini-mn-26' },
 ];
 
 const Contact = () => {
@@ -41,7 +38,7 @@ const Contact = () => {
         <div className="section-label">Let's Talk</div>
         <h2 className="section-heading">Get in Touch</h2>
         <p className="section-subheading">
-          Open to full-time roles, freelance projects, and collaboration. Reach out and I'll get back to you within 24 hours.
+          Interested in building reliable, high-impact software? Reach out and let's talk.
         </p>
 
         <div className="contact-grid">
@@ -164,7 +161,7 @@ const Contact = () => {
                 className="form-status form-status--error"
                 initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }}
               >
-                Something went wrong. Email me directly at yashaswinimn26@gmail.com
+                Something went wrong. Email me directly at yashaswinimn75@gmail.com
               </motion.p>
             )}
           </motion.form>
@@ -181,18 +178,16 @@ const Contact = () => {
         Yashaswini<span style={{ color: "#4f8ef7" }}>.</span>
       </span>
       <span className="footer-role">
-        Full Stack Developer & AI Engineer
+        Software Engineer · Python · Django · React
       </span>
     </div>
 
     {/* Social Links */}
     <div className="footer-socials">
       {[
-        { icon: <Github size={17} />, href: 'https://github.com/yashaswini-mn/', label: 'GitHub' },
+        { icon: <Github size={17} />, href: 'https://github.com/yashaswini-mn-26', label: 'GitHub' },
         { icon: <Linkedin size={17} />, href: 'https://www.linkedin.com/in/yashaswini-m-n/', label: 'LinkedIn' },
-        { icon: <SiKaggle size={17} />, href: 'https://www.kaggle.com/yashaswinimn', label: 'Kaggle' },
-        { icon: <SiLeetcode size={17} />, href: 'https://leetcode.com/u/Yashaswini-m-n/', label: 'LeetCode' },
-        { icon: <Mail size={17} />, href: 'mailto:yashaswinimn26@gmail.com', label: 'Email' },
+        { icon: <Mail size={17} />, href: 'mailto:yashaswinimn75@gmail.com', label: 'Email' },
       ].map(({ icon, href, label }) => (
         <a
           key={label}

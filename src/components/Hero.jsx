@@ -4,10 +4,10 @@ import { ArrowRight, Github, Linkedin, Mail, ExternalLink } from 'lucide-react';
 import './Hero.css';
 
 const stats = [
-  { value: '10+', label: 'Projects Shipped' },
-  { value: '9.2', label: 'CGPA' },
-  { value: '97.3%', label: 'ML Accuracy' },
-  { value: '1+', label: 'Years Exp.' },
+  { value: '1.5+', label: 'Years in software' },
+  { value: '500+', label: 'APIs across products' },
+  { value: '150+', label: 'Pages across products' },
+  { value: '<3s', label: 'Selected workflows' },
 ];
 
 const Hero = () => {
@@ -114,7 +114,7 @@ const Hero = () => {
           {/* Status badge */}
           <motion.div variants={item} className="hero__badge">
             <span className="hero__badge-dot" />
-            Available for opportunities
+            Shipping production software
           </motion.div>
 
           {/* Name */}
@@ -122,14 +122,13 @@ const Hero = () => {
 
           {/* Title */}
           <motion.h1 variants={item} className="hero__title">
-            Full Stack Developer<br />
-            <span className="hero__title-accent">& Aspiring AI Engineer</span>
+            Software Engineer<br />
+            <span className="hero__title-accent">Python · Django · React</span>
           </motion.h1>
 
           {/* Description */}
           <motion.p variants={item} className="hero__desc">
-            Building scalable web applications and intelligent systems.
-            1+ year shipping production-grade solutions with React, Django, and ML at{' '}
+            As part of a two-person team, I helped rebuild Kinetic Education’s legacy tutoring platform with Django REST Framework, React/TypeScript, and SQL Server. Together, we delivered 500+ APIs and 150+ pages, and reduced selected workflow times from 30+ seconds to under 3 at{' '}
             <a href="https://www.thoughtprocess.co.in/" target="_blank" rel="noopener noreferrer" className="hero__company-link">
               Thought Process Systems
               <ExternalLink size={12} />
@@ -157,7 +156,7 @@ const Hero = () => {
             {[
               { icon: <Github size={18} />, href: 'https://github.com/yashaswini-mn-26', label: 'GitHub' },
               { icon: <Linkedin size={18} />, href: 'https://www.linkedin.com/in/yashaswini-m-n/', label: 'LinkedIn' },
-              { icon: <Mail size={18} />, href: 'mailto:yashaswinimn26@gmail.com', label: 'Email' },
+              { icon: <Mail size={18} />, href: 'mailto:yashaswinimn75@gmail.com', label: 'Email' },
             ].map(({ icon, href, label }) => (
               <a key={label} href={href} target="_blank" rel="noopener noreferrer" className="hero__social-link" aria-label={label}>
                 {icon}

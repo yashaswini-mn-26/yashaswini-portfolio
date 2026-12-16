@@ -6,185 +6,80 @@ import './Projects.css';
 const projects = [
   {
     id: 1,
-    title: 'SentinelAPI',
-    subtitle: 'API Monitoring & Failure Prediction',
-    description: 'Built an API monitoring system to detect frameworks and extract endpoints across Django, Flask, and Express. Developed a Flask-based proxy backend with ML-based API failure prediction for real-time monitoring and latency tracking.',
-    impact: 'Real-time ML-based failure prediction with low-latency monitoring pipeline',
-    tech: ['React', 'TypeScript', 'Flask', 'Machine Learning', 'Python'],
-    github: 'https://github.com/yashaswini-mn-26/api-failure-prediction-frontend.git',
-    demo: 'https://api-failure-prediction-frontend.vercel.app/',
+    title: 'Akshara Fruits Cart',
+    subtitle: 'Online ordering and shop management',
+    description: 'Built features for a paid freelance client, including server-enforced customer-specific pricing, same-day order merging into one bill, and a daily fruit-wise quantity list.',
+    impact: 'Flexible delivery slots, instant delivery hours, and Cloudinary photo/video slideshow',
+    tech: ['React', 'Node.js', 'Express', 'MongoDB', 'Cloudinary'],
+    cover: 'AK',
+    github: null,
+    demo: null,
     featured: true,
-    category: 'ML + Backend',
-    image: '/senapi.png',
+    category: 'Full Stack',
+    image: null,
   },
   {
     id: 2,
-    title: 'E-Study LMS',
-    subtitle: 'Full-Stack Learning Management System',
-    description: 'Developed a scalable MERN-based platform with real-time chat, analytics, and progress tracking. Implemented secure authentication using JWT, Google OAuth, and email verification workflows.',
-    impact: 'Secure auth, real-time Socket.IO chat, and full analytics dashboard',
-    tech: ['React', 'Node.js', 'MongoDB', 'Socket.IO', 'JWT', 'Redux'],
+    title: 'Parity Ledger',
+    subtitle: 'Migration QA platform',
+    description: 'Built a QA platform for a 170-page VB.NET-to-Django migration, with legacy-versus-migrated SQL comparison, API/database tracking, code review, and approvals.',
+    impact: 'Helped uncover issues across 25+ pages before sign-off; its SQL extractor is now used by the team',
+    tech: ['React', 'Flask', 'MongoDB', 'SQL'],
+    cover: 'PL',
+    github: null,
+    demo: null,
+    featured: true,
+    category: 'Backend',
+    image: null,
+  },
+  {
+    id: 3,
+    title: 'AI Story Analyzer',
+    subtitle: 'NLP writing analysis tool',
+    description: 'Independently built and shipped a tool that checks grammar, spelling, and vocabulary, detects AI-generated versus human-written text, and assesses grade-level authorship.',
+    impact: 'Combines writing feedback, AI-text detection, and grade-level analysis',
+    tech: ['Python', 'NLP'],
+    cover: 'AI',
+    github: null,
+    demo: 'https://gentle-desert-085a3c800.4.azurestaticapps.net/',
+    featured: true,
+    category: 'AI / ML',
+    image: '/ai.png',
+  },
+  {
+    id: 4,
+    title: 'SentinelAPI',
+    subtitle: 'API monitoring and failure prediction',
+    description: 'Built a monitoring platform with a Flask proxy layer for endpoint discovery, request monitoring, and latency tracking, plus machine-learning-based failure prediction.',
+    impact: 'Connects endpoint discovery and request/latency monitoring with failure prediction',
+    tech: ['React', 'TypeScript', 'Flask', 'Python', 'Machine Learning'],
+    github: 'https://github.com/yashaswini-mn-26/api-failure-prediction-frontend.git',
+    demo: 'https://api-failure-prediction-frontend.vercel.app/',
+    featured: true,
+    category: 'Backend',
+    image: '/senapi.png',
+  },
+  {
+    id: 5,
+    title: 'E-Study',
+    subtitle: 'Learning management platform',
+    description: 'Built learning workflows, progress tracking, and analytics alongside real-time chat for an online learning platform.',
+    impact: 'JWT, Google OAuth, and email-verified login',
+    tech: ['React', 'Node.js', 'Express', 'MongoDB', 'Socket.IO'],
     github: 'https://github.com/yashaswini-mn-26/E-Study',
     demo: 'https://e-studyy.vercel.app/',
     featured: true,
     category: 'Full Stack',
     image: '/dashboard.png',
   },
-  {
-    id: 3,
-    title: 'FinFlow',
-    subtitle: 'Finance Dashboard',
-    description: 'Built a responsive financial dashboard with analytics, transaction tracking, and role-based UI. Implemented interactive visualizations and efficient state management for seamless user experience.',
-    impact: 'Role-based access control with interactive Recharts visualizations',
-    tech: ['React', 'TypeScript', 'Recharts', 'TailwindCSS'],
-    github: 'https://github.com/yashaswini-mn-26/Finance-FinFlow.git',
-    demo: 'https://finance-fin-flow.vercel.app/',
-    featured: true,
-    category: 'Frontend',
-    image: '/finflow.png',
-  },
-  {
-    id: 4,
-    title: 'Whisper',
-    subtitle: 'Anonymous Social Platform',
-    description: 'Developed a real-time anonymous social platform enabling secure content sharing and user interaction. Integrated Firebase Authentication and Firestore for real-time updates and scalable backend.',
-    impact: 'Real-time Firestore updates with anonymous identity system',
-    tech: ['React.js', 'Firebase Auth', 'Firestore', 'Real-time DB'],
-    github: 'https://github.com/yashaswini-mn-26/Confession-App.git',
-    demo: 'https://confession-app-livid.vercel.app/',
-    featured: false,
-    category: 'Full Stack',
-    image: '/whisper.png',
-  },
-  {
-    id: 5,
-    title: 'Plant Disease Prediction',
-    subtitle: 'Deep Learning CNN System',
-    description: 'Trained CNN-based ML/DL models on 17,000+ leaf images for multi-class disease classification. Deployed a real-time inference pipeline for automated predictions.',
-    impact: '97.3% classification accuracy across 17,000+ training images',
-    tech: ['Python', 'TensorFlow', 'PyTorch', 'CNN', 'OpenCV'],
-    github: 'https://github.com/yashaswini-mn-26/Plant-Disease-Prediction.git',
-    demo: '#',
-    featured: false,
-    category: 'ML / AI',
-    image: '/plant.png',
-  },
-  {
-    id: 6,
-    title: 'AI Story Analyser',
-    subtitle: 'NLP-powered SaaS Tool',
-    description: 'Developed a modern, interactive SaaS-inspired AI Story Analyser using React and Model API integration. Engineered a high-performance frontend using React, Framer Motion, and Vite.',
-    impact: 'NLP grammar correction, AI detection, and regional English adaptation',
-    tech: ['React', 'Framer Motion', 'Vite', 'OpenAI API', 'NLP'],
-    github: '#',
-    demo: 'https://gentle-desert-085a3c800.4.azurestaticapps.net/',
-    featured: false,
-    category: 'AI',
-    image: '/ai.png',
-  },
-    {
-    id: 8,
-    title: 'Thought Process Corporate Website',
-    subtitle: 'Corporate Website',
-    description: 'Responsive corporate platform. Modern UI with high accessibility and responsiveness built with Tailwind and Bootstrap.',
-    impact: 'Live production corporate site with analytics integration',
-    tech: ['HTML', 'Tailwind CSS', 'Bootstrap', 'JS'],
-    github: '#',
-    demo: 'https://www.thoughtprocess.co.in/',
-    featured: false,
-    category: 'Frontend',
-    image: '/tps.png',
-  },
-  {
-    id: 7,
-    title: 'Swapnodaya Website',
-    subtitle: 'NGO Production Platform',
-    description: 'Live responsive website developed for NGO platform. Production-ready UI focusing on performance, accessibility, and SEO optimization.',
-    impact: 'Production live with optimized Lighthouse score',
-    tech: ['HTML', 'Tailwind CSS', 'JavaScript'],
-    github: '#',
-    demo: 'https://swapnodaya.com/',
-    featured: false,
-    category: 'Frontend',
-    image: '/swap.png',
-  },
-  {
-    id: 8,
-    title: 'Exskilence Platform',
-    subtitle: 'Corporate Upskilling Website',
-    description: 'Responsive corporate platform for upskilling programs. Modern UI with high accessibility and responsiveness built with Tailwind and Bootstrap.',
-    impact: 'Live production corporate site with analytics integration',
-    tech: ['HTML', 'Tailwind CSS', 'Bootstrap', 'JS'],
-    github: '#',
-    demo: 'https://www.exskilence.com/',
-    featured: false,
-    category: 'Frontend',
-    image: '/exs.png',
-  },
-  {
-    id: 9,
-    title: 'Gesture Volume Control',
-    subtitle: 'Computer Vision Input System',
-    description: 'Real-time hand gesture recognition system controlling system volume using Mediapipe hand landmark detection mapped to audio controls.',
-    impact: 'Real-time gesture recognition at 30fps with Mediapipe landmarks',
-    tech: ['Python', 'OpenCV', 'Mediapipe', 'Computer Vision'],
-    github: 'https://github.com/yashaswini-mn/gesture-volume-control',
-    demo: '#',
-    featured: false,
-    category: 'ML / AI',
-    image: '/gesture.jpg',
-  },
-  {
-    id: 10,
-    title: 'Bookstore App',
-    subtitle: 'Full CRUD MERN Application',
-    description: 'Full CRUD application for managing bookstore inventories with efficient database operations using the MERN stack.',
-    impact: 'Efficient database operations with REST API design patterns',
-    tech: ['MongoDB', 'Express', 'React', 'Node.js'],
-    github: 'https://github.com/yashaswini-mn/BookStore',
-    demo: '#',
-    featured: false,
-    category: 'Full Stack',
-    image: '/book.png',
-  },
-  {
-    id: 11,
-    title: 'Event Management System',
-    subtitle: 'Java EE Web Application',
-    description: 'Web system for event creation and registration with secure backend and MySQL database integration using Java EE stack.',
-    impact: 'Secure backend with MySQL, JDBC, and Java Servlets',
-    tech: ['Java', 'JSP', 'MySQL', 'Servlets', 'JDBC'],
-    github: 'https://github.com/yashaswini-mn/EventManagement',
-    demo: '#',
-    featured: false,
-    category: 'Full Stack',
-    image: '/event.png',
-  },
-  {
-    id: 12,
-    title: 'EStudy LMS Prototype',
-    subtitle: 'UI/UX Figma Design System',
-    description: 'Complete LMS UI prototype with analytics and video tracking. Improved UX workflows for educational platforms with full design system.',
-    impact: 'End-to-end design with analytics dashboard and user flows',
-    tech: ['Figma', 'UI/UX', 'Design System', 'Prototyping'],
-    github: 'https://www.figma.com/proto/wfE3NyjnAilnqfetkk17gl/E-study',
-    demo: '#',
-    featured: false,
-    category: 'Design',
-    image: '/dashboard.png',
-  },
 ];
 
-const categories = ['All', 'Full Stack', 'ML / AI', 'Frontend', 'Backend', 'Design'];
+const categories = ['All', 'Full Stack', 'Backend', 'AI / ML'];
 
 const categoryColor = {
   'Full Stack': 'blue',
-  'ML / AI': 'purple',
-  'Frontend': 'teal',
   'Backend': 'orange',
-  'ML + Backend': 'purple',
-  'AI': 'purple',
-  'Design': 'pink',
+  'AI / ML': 'purple',
 };
 
 const ProjectCard = ({ project, index }) => (
@@ -197,8 +92,16 @@ const ProjectCard = ({ project, index }) => (
     transition={{ duration: 0.4, delay: index * 0.04, ease: [0.16, 1, 0.3, 1] }}
     className={`project-card ${project.featured ? 'project-card--featured' : ''}`}
   >
-    <div className="project-card__image">
-      <img src={project.image} alt={project.title} loading="lazy" />
+    <div className={`project-card__image ${project.image ? '' : 'project-card__image--placeholder'}`}>
+      {project.image ? (
+        <img src={project.image} alt={project.title} loading="lazy" />
+      ) : (
+        <div className="project-card__cover" aria-hidden="true">
+          <span>{project.cover}</span>
+          <strong>{project.title}</strong>
+          <small>{project.subtitle}</small>
+        </div>
+      )}
       <div className="project-card__image-overlay" />
       <span className={`project-card__category project-card__category--${categoryColor[project.category] || 'blue'}`}>
         {project.category}
@@ -259,7 +162,7 @@ const Projects = () => {
         <div className="section-label">Portfolio</div>
         <h2 className="section-heading">Selected Projects</h2>
         <p className="section-subheading">
-          A collection of production-grade applications across full-stack development, machine learning, and AI engineering.
+          A few recent builds—from client-facing commerce features and migration QA to monitoring and learning tools.
         </p>
 
         {/* Category Filter */}
